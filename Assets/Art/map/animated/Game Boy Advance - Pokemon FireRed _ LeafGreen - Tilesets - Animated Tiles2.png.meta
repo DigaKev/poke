@@ -1,0 +1,4907 @@
+fileFormatVersion: 2
+guid: 83b6877d163055c43a7916b2108b8a7e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_2
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68a78184e2d5306459d3a4aada0660d7
+      internalID: -1792275108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_3
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80fc079ccea3a3b498a0e776567acb60
+      internalID: 1852755708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96cb796db7cf28c4dbea91ec27b3909f
+      internalID: -1326689891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da4d56b12dc819f4b9e328060d8a30e3
+      internalID: 1163641124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_6
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52874e7226f33334bbeb6e2f6af46cf6
+      internalID: -518082358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_7
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fdf954a7ac421443bce1e82acdb8b54
+      internalID: -1228424246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_8
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9774896a1677fec44b1a2cb3d1adb7b0
+      internalID: -1179589027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_9
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4115c7e9c2a6e84eb621a396a67fe19
+      internalID: -1615858784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_10
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7c2a9f9b7180f42b1199f971dc46f4
+      internalID: -1049782534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_11
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70347e626135a8b4390a16cc6dcea303
+      internalID: -1814706972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_12
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6d98220f8f1b724eb14901826719b57
+      internalID: 980309458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_13
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64006371dde942469fce0468e126168
+      internalID: 1908234692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_14
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31631e27b220ee74aac7a10e30922d83
+      internalID: -1701378739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_15
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c42c0ec36967b284bbf2a604952d4d88
+      internalID: 1911128572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_16
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87085dca02c8bdb4e96f5006ac36b008
+      internalID: 1011287364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_17
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 377
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f9b450030f6af846b27aa669d4142b7
+      internalID: 821588218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_21
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8356b40271f75df4abb6f197424cd7d5
+      internalID: -319439679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_22
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c07dddd2fbd65354e8cbf411ecb87fe8
+      internalID: 518201979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_23
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 349de2f4cf685a444aec8c5586e2a50b
+      internalID: -188182057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_24
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db71d86a46f11fe4e9283060051a83b3
+      internalID: 542793035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_25
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b82b72a9e364a2f42b52529c48352cc6
+      internalID: -230876537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_26
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e73828ef03a656c49a885845103aab19
+      internalID: -1903391990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_27
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9306a6f6f0221345b526f044cd372d1
+      internalID: -1083633019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_28
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e105edeff846bc41bc4c6478b0b5534
+      internalID: 1291434029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_29
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49858285e999edb46a7ebb92969ca1c2
+      internalID: 1257533453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_30
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dbda25ca6a4d8a40bd68c5248e332a3
+      internalID: 583550493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_31
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f0993468fd4d2745a29e53126301db9
+      internalID: 1263255553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_32
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3ddd4ab6357b644abf54cd7a83874ca
+      internalID: -949626699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_33
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304347d8a5263ab45b39d417351c169b
+      internalID: -269306961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_34
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b3704e5addd1274387302846bbd3012
+      internalID: -918604863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_35
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c2989f7150c2bb4d96bba3ddb310d34
+      internalID: -1818459139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_36
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 368
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b80daf251e70fb4f8efd9cf25949a4b
+      internalID: -868886140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_37
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f05064fb970fc30429fa430b1b7fe748
+      internalID: -242877103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_38
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8631530457be2419d76f1a3a9c73c4
+      internalID: -1786176349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_39
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce5bcf30225f9e6429c8bf18ee527739
+      internalID: -223104470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_40
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 532a6afd4fd6e864f8dca37b2e43ec3b
+      internalID: -524257196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_41
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85ed8e3df069f724d9b6aa22c5acee2a
+      internalID: 946178882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_42
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f612ae43d1a6dd4dad5f78a7d329ac8
+      internalID: 812376956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_43
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cef249172b68c2a419b5b4aab889cbca
+      internalID: -1358868432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_44
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d3808f393cd81647b978fc83d62e3c5
+      internalID: -1015019170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_45
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c5ab33a10fc515419fe3e28d1233629
+      internalID: 1259912308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_46
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c1b4620b417bf949b25cc7d76d2645a
+      internalID: -762523073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_47
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55c20fc489c45e44c8965209ff289a90
+      internalID: -1188902630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_48
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32b9b0ac2ad24cd42b7fb7bfb0ba2b6d
+      internalID: -57273092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_49
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea2baa716452deb48afafbca0116326d
+      internalID: -2119897208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_50
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eea948564684edf479e3fbd511910824
+      internalID: 269780008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_51
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99a742bf429cbff4b9f8b64e8312ddbe
+      internalID: -946496186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_52
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 359
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2653d5cb150d51f4fb99e3519444583e
+      internalID: -507735271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_56
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53ba50c1891df0845b75447ed1272e04
+      internalID: 1916122941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_57
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 986b0ba80282c7d468adc56fb0fb9a9c
+      internalID: -1487055136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_58
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2108783847798334b8b67393790fadcd
+      internalID: -33719234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_59
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9fb4bdfef162849b0bfd76fee564e1
+      internalID: -93711402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_60
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0a47a890f3eee44bb421dc47917e2bb
+      internalID: 1862348977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_61
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a45acd8d9e5a1604f9a4a70adb0b41b3
+      internalID: 332856525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_62
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b912b23936ea1554691aa07d4803fa28
+      internalID: -574976170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_63
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2ca7c63b56a4549a934424a650f6cf
+      internalID: -810922891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_71
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdbe6a70be3c90b498e2285ce546f517
+      internalID: 931571907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_72
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367a217cedd12e04c922edf027a1bf0d
+      internalID: -1510491081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_73
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e125f387fa0546c4c91760f988d580a9
+      internalID: 1322235517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_74
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd498ff8dc43311438ce356b720adf93
+      internalID: -1009958991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_75
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfbbebc6afde2b14bab1cd73dfae1926
+      internalID: -1195160980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_76
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbd4e18e19ef13f4db233cc9dab77809
+      internalID: -1335417127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_77
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 131feaeb5058ada4b9f7ea0a1f68b0ef
+      internalID: -347937706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_78
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 325
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 119218409884fa44f81680c2ffa23792
+      internalID: -1711291216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_86
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 060e85fbd704a3746bc5c4ded76e4923
+      internalID: -1791592834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_87
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6026421a58b6f64eae43df81829ef94
+      internalID: -1028087681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_88
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b64bcd2c660690479b6c70d01e83c13
+      internalID: 601484789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_89
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 529beb4ace78f9f49b69019b205fc6ca
+      internalID: -112690990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_90
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6096c40dedef3fa42aaa43444603c9c0
+      internalID: -1317865426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_91
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8972c519c880d444c8c611a940cff865
+      internalID: 1693891596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_92
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8777a433a482b344bb8a44c5a1ee245c
+      internalID: -2009502009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_93
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 308
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc87581b8ece73749b1718338385d3d4
+      internalID: 2026741734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_105
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb2bcae5b7c6aac49af74308cd52f6ca
+      internalID: -740310747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_106
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87ec766f26465914aa82a36d35d3c30c
+      internalID: -21250581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_107
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f132223193426c4298a8969a3cf278a
+      internalID: 380720112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_108
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b67b29accf6d7464e92409c1781364bb
+      internalID: 121188306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_109
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bcade9555419374aa63e008d2788207
+      internalID: 311159697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_110
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2f7873fbdf5d0f4e83ccd85afd457d0
+      internalID: -1632642687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_111
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8d3e447663e6554aba757cc28ec92f4
+      internalID: 2057192295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_112
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 291
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eccf7e309886d04db9d6f2a963bbcfb
+      internalID: 438589724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_143
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a5f2501f5b7c0141943c5ee3be0cfe4
+      internalID: -1871561428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_144
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d9a1f6684b3784c894c7bde70a238e
+      internalID: -1346374056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_145
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e86c347d6a4a2d742bc2d5f6bb6a7f1d
+      internalID: 867706305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_146
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13a5dad43d6078146a6e8bd5e35f0b56
+      internalID: -1229225714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_147
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 563b7a37b4626724bbc49adc8682421f
+      internalID: 984186221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_148
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2c512bc62821e44994cb7f545fa19d5
+      internalID: -1332289626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_149
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5196720179d0b4e429186984da63f91c
+      internalID: 289784705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_150
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 240
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e146b89c0b7f33e44b6fe68735833412
+      internalID: -1323015727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_165
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0712341bcfb252b4ea4058353b11c401
+      internalID: 2103213945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_166
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddc92df4d21c8f429fcee896b7663c3
+      internalID: 1171130464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_167
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaeb87466da31d84b832c4eb9eb33eb1
+      internalID: -803795354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_168
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87685d3c56d8b214db4eeae09e081e01
+      internalID: 278088189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_169
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8d076f3f9822b4685416f8034d4c90
+      internalID: 1140416739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_170
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 712199b8a5eb83e4c8f75da6f2ea6a5a
+      internalID: -1899950894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_171
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a7155ac3512be342ba4af2d383c8137
+      internalID: -1404094122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_172
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 223
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 402d8eeb31a888645a6c5eda08fe5e83
+      internalID: -1574252602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_173
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c51e668f4f7674da37f0ab728060c0
+      internalID: 1615316207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_174
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa10e852c0540284092c971b66fdbffb
+      internalID: -598592527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_175
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32bb391c8336a174688a591bb31a3dca
+      internalID: 368907850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_176
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df8d010abed4bd746a84929fb00496f5
+      internalID: -1372259401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_177
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9625dbbe003d5bb41b4f90f57446a752
+      internalID: -1314647001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_178
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaeed0b70c2ffd44ab47ff3d42affbcb
+      internalID: -13650064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_179
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17e4983bbacaae541a857cd746e14990
+      internalID: -174342953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_180
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 206
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 783c9cf5f160f824ca22b14551e3af2d
+      internalID: 346794477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_181
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebe9e66e4bfbe74478e08bc47f5e2bc2
+      internalID: -1384582914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_182
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a47c390ebd9cf7f4bb1ccc8a0e6d9961
+      internalID: 1704637574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_183
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc79652e9243ee34dbe6c81e18145ba1
+      internalID: -1751186954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_184
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f2335e4f4ccc9c409dd7cb29d890a32
+      internalID: -1782598550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_185
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98b733c32ed444409a5e0a35e83a841
+      internalID: -1454597870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_186
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a234b97f4bd2294190ba6a2bfa2594b
+      internalID: 900911223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_187
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afe146a40b4d08644a88ab2faf9caa1b
+      internalID: 1596654428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_188
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 189
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88fe6c71099d1d041877d5b7fabd2eef
+      internalID: -1519214102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_197
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 173
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1fc34097aa1e374dacee0c316cb1b5d
+      internalID: -1333583664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_198
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 173
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bea9b6f7d78864c4d9e65ea7c91a5eb9
+      internalID: -1171414505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_199
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 174
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5900d450da17024aa21c86d0b7d4233
+      internalID: -8595426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_200
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 174
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 836f7313664ca7b4d9aef2c1beaa2481
+      internalID: 981822868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_201
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 174
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697cec6789cf2a648b2a66711d73abb3
+      internalID: 1826387119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_202
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 174
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd51ad8a61e27784292ab948f0f452ed
+      internalID: -2112449297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_203
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 173
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ac3b87b83651054492a6c3ab48c9ebb
+      internalID: 299843197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_204
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 173
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a815ea3ec5cf98458cb32682f5c5a04
+      internalID: -1035735527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_211
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 155
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9301714dc656f4c4d862176df3b3c3d6
+      internalID: -1153699545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_212
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 155
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc3c69ba34d9c1459da837038a5b9bd
+      internalID: 1836721914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_213
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 155
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4eb624a0e657f1e44b9d0fd1ba11cba1
+      internalID: -193809435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_214
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 155
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 171122529485f9244ad97316085a2091
+      internalID: -50765632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_215
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 155
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f1a96df71383f94c9efb529068f9c3f
+      internalID: -1458775482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_228
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 137
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83dbd116beea1a845a68f87e0feb8ce7
+      internalID: -510732038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_229
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 136
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b5414ac986224144849606bc0cf42af
+      internalID: 1075063113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_242
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 114
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dad023d93e13df4ca7bd6b110a08028
+      internalID: -1547303729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_243
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 114
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: beb9e2aaa063b5b48a0d07394e1265c8
+      internalID: 45829905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_244
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 114
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911852ec30503d44487bfbc39e931d12
+      internalID: -1031578133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_245
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 114
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 071e819c3a14b364591aeec61587fcee
+      internalID: 637939499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_251
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 78
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 556db842ee3af9b40989a70f25fa267d
+      internalID: -218541547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_252
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 78
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4ebe702cdfcba242bf1b48909b0580a
+      internalID: -337118595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_253
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 78
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9327da9a0a53b9540b8dbaa4afe3141a
+      internalID: 414793991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_254
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 78
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d89c7e1596c7fd74ead39f037cefddd8
+      internalID: 633322833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_274
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 59
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3b7102775cbae544bfca7b30f8f5708
+      internalID: 2103333500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_275
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 59
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: caa7bb3adbfb78b4ea6312bae37cda3d
+      internalID: 1991736185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_276
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 59
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 058e6174ae4850e42a14e81366806451
+      internalID: -1419167050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_277
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 59
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 938d50ab25a7c7344b9e64af7cc53ea9
+      internalID: 1574358452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_278
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 269
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f9bbf4e51f07245bc007b45223d2a6
+      internalID: -1011726718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e8f8b5355e6e84cb2f5d01977ca2d7
+      internalID: -666971069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_1
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 256a8b2d854efad4cad3917526e4d407
+      internalID: 1425551850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_18
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d7a3c984444e14db74daf2f1c8faf4
+      internalID: 116247460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e755eca78438dae489995a34ed12cd0e
+      internalID: -571513560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_20
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 001a3e61b2b0b8842b522c3923ef2a72
+      internalID: -2129328055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_53
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e0345f071c0c045903e7f6184a0497
+      internalID: -1289641695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_54
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932b15eee84fd8d499e02d38adcaf0a2
+      internalID: -1191166573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_55
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1419283112f4e144184e7ba55ba9d518
+      internalID: 615072892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_64
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9158d52c66c40f444a2930ce71b9f1c9
+      internalID: -639446932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_65
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6420ad2ea44c4a84989e760541d19113
+      internalID: 1702091299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_66
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f35e0ed2366fb459efd1ef28a8697f
+      internalID: -749033942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_67
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 279
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 066f972031dab624697cfb8beddfe54c
+      internalID: -676368771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_68
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ddd8bb65f535c348b3d126ff8066a6b
+      internalID: 1152916515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_69
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55112d65479c1a542a7760e3ea6fe76c
+      internalID: -1729342787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_70
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16874de7e97de254e8ddaad3ead7ea01
+      internalID: -2051799987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_79
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 255
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6aecd98445561944b3dfca7d3212150
+      internalID: 2043001961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_80
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c392826e6eaf7d40b70683cf7747cb9
+      internalID: 183235000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_81
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee2eac8b0c5b574a91b46a801fcd144
+      internalID: 1827955176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_82
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0944b8b5d881a604ebf52da31cfab16a
+      internalID: 1265221370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_83
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cbb1ce32cd5fd24082d6c9da5c34bf6
+      internalID: 1529908757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_84
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db7811b31195b54885faa4bb6b78890
+      internalID: 1742885560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_85
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 579d8d33519c9a34b8497ea07c7c041c
+      internalID: 1971840522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_94
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9289caeee78d0a34abb4a0c1b2a5074c
+      internalID: -1534455697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_95
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab48f8bea4c44d468004d4d890539ee
+      internalID: 1695608473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_96
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397e05fd2c6c31949a1993cda7dce7eb
+      internalID: 1336936826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_97
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12dae1631ddf56e4c864c8c33399c98d
+      internalID: 2135682867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_98
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ea743a87516cb54cabaee68a568e736
+      internalID: 2023229930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_99
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 271
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c39c71faf896164caee4d822dc02911
+      internalID: 935277686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_100
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6163e905a78893a499d9f55ace49b39f
+      internalID: 361540651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_101
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec7a3c5894006543b492fd22942b56d
+      internalID: -1892355760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_102
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa675210c21e4a44a850d3b26304f7fb
+      internalID: 598785158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_103
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 247
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa0d383b753d45541acfbfa5c955f00e
+      internalID: -1398326139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_104
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a3467ce401e8c0489fb6816a94c1e57
+      internalID: 787002181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_113
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1527f45c76710d46badaea4d09ef16c
+      internalID: 1077085966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_114
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9553cb979a60a0d4e9dddcbde7f45643
+      internalID: 1506723897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_115
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 627875026a8bd5a47b83da055da7134c
+      internalID: -1270241758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_116
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67e810f35e288f3448025c9c88c2d56b
+      internalID: -2100292188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_117
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 112b7b981f2878c42ba48ccb6a22b535
+      internalID: 919000679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_118
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba104f28fd32b148921a73bc66b2fe2
+      internalID: -400037500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_119
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ab2a39c8c8a569449b07bc7037ac558
+      internalID: -1934783985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_120
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b7516b206ebd5147a8855d0ea43245e
+      internalID: 1232524582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_121
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03e67aa92e308d44382b3407d90194cf
+      internalID: 2012759670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_122
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb38a9f7231c10543877348db0eeaca0
+      internalID: -1901424855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_123
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419742b434530a4438ab13e370b16661
+      internalID: 1780142342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_124
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5fc163610ad73442887959af03c7c5e
+      internalID: -290754363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_125
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12874fd7c7499624f8cd7a433a0ac791
+      internalID: 275928963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_126
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 713f5b4eb83a956448cb4959b8ebfd82
+      internalID: 503974504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_127
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3299f700db8372489c12253a3371b98
+      internalID: 1956284068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_128
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85dd2699e4a94384094cbdd85565232a
+      internalID: -295326964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_129
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc1dcedee86fd4d488aa253547b82a22
+      internalID: 50145748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_130
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8287db89141ccb34b88fb3c610e6ec39
+      internalID: -1137182708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_131
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9bf783c0c078240872bbeec3428803
+      internalID: -1116778020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_132
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1f164ad30987bb43a4dd423f6e3f53f
+      internalID: -119936169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_133
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fb4a7bf0cda06044adc6a6a47d2613e
+      internalID: 1109063340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_134
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f706e6da0614043a68ca0f6b503ac5
+      internalID: 2074671442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_135
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 316
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8f7df5f387b26842815128afd5ab374
+      internalID: 839173170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_136
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8fe44af8734f53469d22ffe91f1c50f
+      internalID: 1243448364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_137
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2785952c80a28e94e82f0d71d5adb7bb
+      internalID: -668380076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_138
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02bed227785d69e468ee2febde7ada53
+      internalID: -351412731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_139
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89036d4f3be8de84da64f6cc323bb357
+      internalID: -1493820004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_140
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d453d904dead8154b9438533ca9ba953
+      internalID: -194066452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_141
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 823467606744bdd499a65b79c92726f6
+      internalID: -1367769276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_142
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e3ca702623bf054b9f747bd51eab7b8
+      internalID: 1639218607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated
+        Tiles2_151
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 308
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 723859d7b8fa937468f11aa6ea033f7d
+      internalID: 1017366375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_0: -666971069
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_1: 1425551850
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_10: -1049782534
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_100: 361540651
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_101: -1892355760
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_102: 598785158
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_103: -1398326139
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_104: 787002181
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_105: -740310747
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_106: -21250581
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_107: 380720112
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_108: 121188306
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_109: 311159697
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_11: -1814706972
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_110: -1632642687
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_111: 2057192295
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_112: 438589724
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_113: 1077085966
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_114: 1506723897
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_115: -1270241758
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_116: -2100292188
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_117: 919000679
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_118: -400037500
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_119: -1934783985
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_12: 980309458
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_120: 1232524582
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_121: 2012759670
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_122: -1901424855
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_123: 1780142342
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_124: -290754363
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_125: 275928963
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_126: 503974504
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_127: 1956284068
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_128: -295326964
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_129: 50145748
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_13: 1908234692
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_130: -1137182708
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_131: -1116778020
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_132: -119936169
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_133: 1109063340
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_134: 2074671442
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_135: 839173170
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_136: 1243448364
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_137: -668380076
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_138: -351412731
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_139: -1493820004
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_14: -1701378739
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_140: -194066452
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_141: -1367769276
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_142: 1639218607
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_143: -1871561428
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_144: -1346374056
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_145: 867706305
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_146: -1229225714
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_147: 984186221
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_148: -1332289626
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_149: 289784705
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_15: 1911128572
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_150: -1323015727
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_151: 1017366375
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_152: 1656169436
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_153: -1329644524
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_154: 393765895
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_155: 977809873
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_156: 2038773362
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_157: 151243550
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_158: -284724692
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_159: -1018190490
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_16: 1011287364
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_160: -1781650706
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_161: -1477974656
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_162: -538307806
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_163: -81515422
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_164: 340252508
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_165: 2103213945
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_166: 1171130464
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_167: -803795354
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_168: 278088189
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_169: 1140416739
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_17: 821588218
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_170: -1899950894
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_171: -1404094122
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_172: -1574252602
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_173: 1615316207
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_174: -598592527
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_175: 368907850
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_176: -1372259401
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_177: -1314647001
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_178: -13650064
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_179: -174342953
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_18: 116247460
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_180: 346794477
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_181: -1384582914
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_182: 1704637574
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_183: -1751186954
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_184: -1782598550
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_185: -1454597870
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_186: 900911223
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_187: 1596654428
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_188: -1519214102
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_189: 464208756
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_19: -571513560
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_190: -256984127
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_191: -1478101818
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_192: 1936165253
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_193: -1538311144
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_194: 1882491321
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_195: -1455664929
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_196: -36582344
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_197: -1333583664
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_198: -1171414505
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_199: -8595426
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_2: -1792275108
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_20: -2129328055
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_200: 981822868
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_201: 1826387119
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_202: -2112449297
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_203: 299843197
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_204: -1035735527
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_205: -960560199
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_206: 444383673
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_207: 1851152957
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_208: 365949522
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_209: 2048199999
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_21: -319439679
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_210: -1199086799
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_211: -1153699545
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_212: 1836721914
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_213: -193809435
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_214: -50765632
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_215: -1458775482
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_216: -952444580
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_217: -1588092880
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_218: -1283942205
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_219: -704774317
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_22: 518201979
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_220: 930821662
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_221: -1438060166
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_222: 1983228746
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_223: 485052876
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_224: 1409183599
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_225: -443979973
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_226: 459417904
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_227: 1874667788
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_228: -510732038
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_229: 1075063113
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_23: -188182057
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_230: -1758665977
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_231: 1179988003
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_232: 394884517
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_233: 1557650959
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_234: -1905464208
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_235: 1690658000
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_236: -746516348
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_237: 394700048
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_238: 35417774
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_239: -1327563896
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_24: 542793035
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_240: -704282680
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_241: -1815932146
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_242: -1547303729
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_243: 45829905
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_244: -1031578133
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_245: 637939499
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_246: -2042112829
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_247: 1761115416
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_248: 1415085440
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_249: -377426006
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_25: -230876537
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_250: 1878162433
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_251: -218541547
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_252: -337118595
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_253: 414793991
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_254: 633322833
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_255: -527797110
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_256: -222304527
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_257: -1307796479
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_258: 1370578515
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_259: -1929673603
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_26: -1903391990
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_260: 995461155
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_261: -796002343
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_262: 1825896894
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_263: -1224572495
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_264: -314853713
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_265: 1215043646
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_266: -1165077801
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_267: -616959913
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_268: 1181949549
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_269: -958214565
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_27: -1083633019
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_270: -937175351
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_271: 933059741
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_272: 1627345096
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_273: -1869512381
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_274: 2103333500
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_275: 1991736185
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_276: -1419167050
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_277: 1574358452
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_278: -1011726718
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_28: 1291434029
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_29: 1257533453
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_3: 1852755708
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_30: 583550493
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_31: 1263255553
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_32: -949626699
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_33: -269306961
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_34: -918604863
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_35: -1818459139
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_36: -868886140
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_37: -242877103
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_38: -1786176349
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_39: -223104470
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_4: -1326689891
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_40: -524257196
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_41: 946178882
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_42: 812376956
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_43: -1358868432
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_44: -1015019170
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_45: 1259912308
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_46: -762523073
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_47: -1188902630
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_48: -57273092
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_49: -2119897208
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_5: 1163641124
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_50: 269780008
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_51: -946496186
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_52: -507735271
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_53: -1289641695
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_54: -1191166573
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_55: 615072892
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_56: 1916122941
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_57: -1487055136
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_58: -33719234
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_59: -93711402
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_6: -518082358
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_60: 1862348977
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_61: 332856525
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_62: -574976170
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_63: -810922891
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_64: -639446932
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_65: 1702091299
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_66: -749033942
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_67: -676368771
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_68: 1152916515
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_69: -1729342787
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_7: -1228424246
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_70: -2051799987
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_71: 931571907
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_72: -1510491081
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_73: 1322235517
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_74: -1009958991
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_75: -1195160980
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_76: -1335417127
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_77: -347937706
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_78: -1711291216
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_79: 2043001961
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_8: -1179589027
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_80: 183235000
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_81: 1827955176
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_82: 1265221370
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_83: 1529908757
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_84: 1742885560
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_85: 1971840522
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_86: -1791592834
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_87: -1028087681
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_88: 601484789
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_89: -112690990
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_9: -1615858784
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_90: -1317865426
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_91: 1693891596
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_92: -2009502009
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_93: 2026741734
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_94: -1534455697
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_95: 1695608473
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_96: 1336936826
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_97: 2135682867
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_98: 2023229930
+      Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_99: 935277686
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

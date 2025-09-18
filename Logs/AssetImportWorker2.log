@@ -1,0 +1,1266 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.16f1 (d2c21f0ef2f1) revision 13812255'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Core' Language: 'fr' Physical Memory: 31892 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.16f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+F:/Unity/Pokemon
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+53306
+Successfully changed project path to: F:/Unity/Pokemon
+F:/Unity/Pokemon
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [29988] Host "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3582601585 [EditorId] 3582601585 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRAL4LV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [29988] Host "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3582601585 [EditorId] 3582601585 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRAL4LV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 5.81 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.16f1 (d2c21f0ef2f1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path F:/Unity/Pokemon/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3070 Ti (ID=0x2482)
+    Vendor:   NVIDIA
+    VRAM:     8018 MB
+    Driver:   32.0.15.8097
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56988
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.005590 seconds.
+- Loaded All Assemblies, in  0.190 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 145 ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.325 seconds
+Domain Reload Profiling: 514ms
+	BeginReloadAssembly (58ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (73ms)
+		LoadAssemblies (56ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (72ms)
+			TypeCache.Refresh (71ms)
+				TypeCache.ScanAssembly (64ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (325ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (297ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (213ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (1ms)
+			ProcessInitializeOnLoadAttributes (58ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.331 seconds
+Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.366 seconds
+Domain Reload Profiling: 696ms
+	BeginReloadAssembly (78ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (14ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (23ms)
+	LoadAllAssembliesAndSetupDomain (207ms)
+		LoadAssemblies (157ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (95ms)
+			TypeCache.Refresh (80ms)
+				TypeCache.ScanAssembly (72ms)
+			ScanForSourceGeneratedMonoScriptInfo (11ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (367ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (282ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (37ms)
+			ProcessInitializeOnLoadAttributes (205ms)
+			ProcessInitializeOnLoadMethodAttributes (20ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 2.53 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4223 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 69 unused Assets / (245.1 KB). Loaded Objects now: 4686.
+Memory consumption went from 191.8 MB to 191.6 MB.
+Total: 2.613700 ms (FindLiveObjects: 0.238700 ms CreateObjectMapping: 0.086100 ms MarkObjects: 2.103800 ms  DeleteObjects: 0.184700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 215382.911896 seconds.
+  path: Assets/Art/map/animated/water p/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_86.asset
+  artifactKey: Guid(6c285a7b71a2d8f47bdb6227b779afd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/map/animated/water p/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_86.asset using Guid(6c285a7b71a2d8f47bdb6227b779afd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ee4f64c444c9da38555ae4c0c3cd9a52') in 0.038128 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/map/animated/water p/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_89.asset
+  artifactKey: Guid(f2af1fa84c385644ba628773c9200fea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/map/animated/water p/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_89.asset using Guid(f2af1fa84c385644ba628773c9200fea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e161b3e3f96b17200b26007cd74a86e4') in 0.011369 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.726634 seconds.
+  path: Assets/Art/map/animated/flower/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_211.asset
+  artifactKey: Guid(8e51411bdd49fce4bb6772e90d2b444e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/map/animated/flower/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_211.asset using Guid(8e51411bdd49fce4bb6772e90d2b444e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ff62169209527875cc6d6b5c3587bb9e') in 0.009444 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Art/map/animated/flower/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_215.asset
+  artifactKey: Guid(57f67689274fc734ea36f5f7c6d314ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/map/animated/flower/Game Boy Advance - Pokemon FireRed _ LeafGreen - Tilesets - Animated Tiles2_215.asset using Guid(57f67689274fc734ea36f5f7c6d314ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2dc6c0180869a3e7a965f68b2f3988d8') in 0.008754 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 29.396597 seconds.
+  path: Assets/Art/Battle/circle battle.png
+  artifactKey: Guid(75544674862083646b824bbe7ea28584) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Battle/circle battle.png using Guid(75544674862083646b824bbe7ea28584) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a7d5be8123da3063fcd749bf70ebb22b') in 0.040432 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.266 seconds
+Refreshing native plugins compatible for Editor in 2.05 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.619 seconds
+Domain Reload Profiling: 884ms
+	BeginReloadAssembly (101ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (118ms)
+		LoadAssemblies (156ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (620ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (261ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (40ms)
+			ProcessInitializeOnLoadAttributes (179ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 2.88 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4203 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.3 KB). Loaded Objects now: 4700.
+Memory consumption went from 182.8 MB to 182.6 MB.
+Total: 3.205000 ms (FindLiveObjects: 0.266900 ms CreateObjectMapping: 0.106300 ms MarkObjects: 2.606100 ms  DeleteObjects: 0.224900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.269 seconds
+Refreshing native plugins compatible for Editor in 2.28 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.609 seconds
+Domain Reload Profiling: 876ms
+	BeginReloadAssembly (106ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (116ms)
+		LoadAssemblies (163ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (609ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (265ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (43ms)
+			ProcessInitializeOnLoadAttributes (177ms)
+			ProcessInitializeOnLoadMethodAttributes (20ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 2.96 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.4 KB). Loaded Objects now: 4704.
+Memory consumption went from 185.0 MB to 184.8 MB.
+Total: 2.547800 ms (FindLiveObjects: 0.262100 ms CreateObjectMapping: 0.094200 ms MarkObjects: 2.049400 ms  DeleteObjects: 0.141700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 257.926118 seconds.
+  path: Assets/Art/Battle/animBattle.anim
+  artifactKey: Guid(b9303af92397cfb4ea1fdfdf322879f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/Battle/animBattle.anim using Guid(b9303af92397cfb4ea1fdfdf322879f1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '112b8ae493c803415aeb07f497abe246') in 0.006895 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.260 seconds
+Refreshing native plugins compatible for Editor in 2.25 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.580 seconds
+Domain Reload Profiling: 839ms
+	BeginReloadAssembly (97ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (119ms)
+		LoadAssemblies (156ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (580ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (255ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (39ms)
+			ProcessInitializeOnLoadAttributes (169ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 2.37 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4203 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.4 KB). Loaded Objects now: 4708.
+Memory consumption went from 186.7 MB to 186.5 MB.
+Total: 2.668800 ms (FindLiveObjects: 0.276200 ms CreateObjectMapping: 0.117900 ms MarkObjects: 2.124300 ms  DeleteObjects: 0.149800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.257 seconds
+Refreshing native plugins compatible for Editor in 2.50 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.634 seconds
+Domain Reload Profiling: 891ms
+	BeginReloadAssembly (101ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (112ms)
+		LoadAssemblies (151ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (635ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (274ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (181ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 2.13 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.3 KB). Loaded Objects now: 4712.
+Memory consumption went from 188.9 MB to 188.7 MB.
+Total: 2.758100 ms (FindLiveObjects: 0.241500 ms CreateObjectMapping: 0.095200 ms MarkObjects: 2.279500 ms  DeleteObjects: 0.141300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.251 seconds
+Refreshing native plugins compatible for Editor in 1.81 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.609 seconds
+Domain Reload Profiling: 859ms
+	BeginReloadAssembly (95ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (110ms)
+		LoadAssemblies (146ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (609ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (276ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (41ms)
+			ProcessInitializeOnLoadAttributes (190ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 2.91 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.3 KB). Loaded Objects now: 4716.
+Memory consumption went from 190.8 MB to 190.6 MB.
+Total: 2.642200 ms (FindLiveObjects: 0.258100 ms CreateObjectMapping: 0.114500 ms MarkObjects: 2.112900 ms  DeleteObjects: 0.155900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Refreshing native plugins compatible for Editor in 2.47 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7 unused Assets / (198.5 KB). Loaded Objects now: 4716.
+Memory consumption went from 126.5 MB to 126.3 MB.
+Total: 2.929000 ms (FindLiveObjects: 0.299200 ms CreateObjectMapping: 0.141900 ms MarkObjects: 2.319300 ms  DeleteObjects: 0.168000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.255 seconds
+Refreshing native plugins compatible for Editor in 1.94 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.635 seconds
+Domain Reload Profiling: 889ms
+	BeginReloadAssembly (99ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (16ms)
+	LoadAllAssembliesAndSetupDomain (114ms)
+		LoadAssemblies (153ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (635ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (275ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (191ms)
+			ProcessInitializeOnLoadMethodAttributes (19ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 1.92 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.6 KB). Loaded Objects now: 4720.
+Memory consumption went from 192.7 MB to 192.5 MB.
+Total: 2.675900 ms (FindLiveObjects: 0.257200 ms CreateObjectMapping: 0.127100 ms MarkObjects: 2.087000 ms  DeleteObjects: 0.203700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.263 seconds
+Refreshing native plugins compatible for Editor in 1.98 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.620 seconds
+Domain Reload Profiling: 881ms
+	BeginReloadAssembly (102ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (117ms)
+		LoadAssemblies (159ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (620ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (277ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (18ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (43ms)
+			ProcessInitializeOnLoadAttributes (191ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 1.98 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.3 KB). Loaded Objects now: 4724.
+Memory consumption went from 194.7 MB to 194.5 MB.
+Total: 2.418400 ms (FindLiveObjects: 0.238200 ms CreateObjectMapping: 0.090000 ms MarkObjects: 1.942000 ms  DeleteObjects: 0.147700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.261 seconds
+Refreshing native plugins compatible for Editor in 2.16 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.637 seconds
+Domain Reload Profiling: 897ms
+	BeginReloadAssembly (98ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (119ms)
+		LoadAssemblies (156ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (638ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (274ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (182ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (6ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 2.58 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (219.5 KB). Loaded Objects now: 4728.
+Memory consumption went from 196.6 MB to 196.4 MB.
+Total: 2.695500 ms (FindLiveObjects: 0.280100 ms CreateObjectMapping: 0.121100 ms MarkObjects: 2.139600 ms  DeleteObjects: 0.153900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.260 seconds
+Refreshing native plugins compatible for Editor in 2.15 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.613 seconds
+Domain Reload Profiling: 872ms
+	BeginReloadAssembly (101ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (117ms)
+		LoadAssemblies (157ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (7ms)
+			TypeCache.Refresh (3ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (613ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (279ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (16ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (191ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 2.65 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.4 KB). Loaded Objects now: 4732.
+Memory consumption went from 198.5 MB to 198.3 MB.
+Total: 2.517100 ms (FindLiveObjects: 0.281000 ms CreateObjectMapping: 0.104400 ms MarkObjects: 1.982500 ms  DeleteObjects: 0.148800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.265 seconds
+Refreshing native plugins compatible for Editor in 2.21 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.673 seconds
+Domain Reload Profiling: 936ms
+	BeginReloadAssembly (97ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (121ms)
+		LoadAssemblies (159ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (8ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (673ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (267ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (19ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (179ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (5ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 2.09 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4204 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 41 unused Assets / (217.6 KB). Loaded Objects now: 4736.
+Memory consumption went from 200.4 MB to 200.2 MB.
+Total: 3.088200 ms (FindLiveObjects: 0.280700 ms CreateObjectMapping: 0.110500 ms MarkObjects: 2.522800 ms  DeleteObjects: 0.173500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 3244.632162 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '48208f84c703bd7bb4ba40c00eb505d0') in 0.243011 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 32.704690 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9d4c43e6cf543df47d57632b04e88756') in 0.390299 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 45.448325 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ebb92eb75074a498efdd862f4c9e86d9') in 0.351697 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 71.236292 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4571782c20fde1dfe6bce849f890c04d') in 0.347210 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 710.504854 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1b4837a1f72d0f3b839d965ccad03896') in 0.300521 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 2.376312 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '30192be89646fbf6efe8b9becb7c38fe') in 0.224446 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 9.391125 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '56b9a3b01f6394f2debebb85d876569f') in 0.176267 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 61.299477 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e792b862ae669642286416b2a012ce5c') in 0.297545 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 61.524380 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd60c9ccd5f8549f3602d82fbecb9d1a0') in 0.286331 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 14.100056 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4ad2ef750c53a83940b5d9e446220e0c') in 0.269648 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 70.580584 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3bc6af4023e16df5103e193fc40cca45') in 0.360604 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 70.551664 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2e536b7fc4cb294b1b6b671cdd4cb6ae') in 0.276703 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 3.875365 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '696395309710453012f183a92df389cf') in 0.249391 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 9.638209 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '18d192743d3b70a81a86ef4f9fb7ac28') in 0.373053 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 45.085835 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a13bd3c3e9425b7fb44d1308e2297d2') in 0.041926 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 10.050411 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'db34143727bf4771ae8a2b53a8743996') in 0.052796 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 238.416542 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f8ddb7a5cb4d681d96892eb86c1efbd5') in 0.287878 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 133.568847 seconds.
+  path: Assets/Art/pokemon/pokemon1.png
+  artifactKey: Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pokemon1.png using Guid(e5394e8c03d18fe4ba3218e040827d00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a4d6dc4acddb4e5dbd5a536ffa272fb8') in 0.199669 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 154
+========================================================================
+Received Import Request.
+  Time since last request: 27.602828 seconds.
+  path: Assets/Art/pokemon/battle
+  artifactKey: Guid(4f06fc32972893f4b9b05f2816600bac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle using Guid(4f06fc32972893f4b9b05f2816600bac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '23d44961b65eee802ac7a8065334b931') in 0.000360 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 25.495014 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_0.asset
+  artifactKey: Guid(a7297f14141642e40aea85345a2bdb76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_0.asset using Guid(a7297f14141642e40aea85345a2bdb76) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e5d9920ee2cee0e597fdb54764947cfd') in 0.012108 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 58.043078 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_1.asset
+  artifactKey: Guid(bec96a94be9be0242a8c34dc4bcfdff0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_1.asset using Guid(bec96a94be9be0242a8c34dc4bcfdff0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd42f59438a4c2db2ae75b0c3bdba2a5f') in 0.015899 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_13.asset
+  artifactKey: Guid(28cd24d472c010c488ab4f3696f54a16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_13.asset using Guid(28cd24d472c010c488ab4f3696f54a16) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '54749c41bb204f836866705592457a4b') in 0.013740 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_25.asset
+  artifactKey: Guid(12772ab5d299b374eb20532af11b0312) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_25.asset using Guid(12772ab5d299b374eb20532af11b0312) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '48ae794e071d7bcacaec7f1c7e24aea3') in 0.015896 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_31.asset
+  artifactKey: Guid(ba825199d96af8147906a5fe389d4a39) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_31.asset using Guid(ba825199d96af8147906a5fe389d4a39) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4b99a00969b50eadd4c777a042de373e') in 0.015174 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_34.asset
+  artifactKey: Guid(737a205ca482e6147afec0bbcb5aa559) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_34.asset using Guid(737a205ca482e6147afec0bbcb5aa559) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '019ac83fb3b84d9398caeff5ba2f7ccf') in 0.013003 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_39.asset
+  artifactKey: Guid(4526b1068186e9d419d12b7e61e2b681) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_39.asset using Guid(4526b1068186e9d419d12b7e61e2b681) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7d6d7e32d24fb30ca70e4c413291e366') in 0.054500 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_24.asset
+  artifactKey: Guid(08e385c1c4d670a4ebff3cbb52ae4078) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_24.asset using Guid(08e385c1c4d670a4ebff3cbb52ae4078) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0c195a57f75594f916710ee259f9937e') in 0.033445 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_150.asset
+  artifactKey: Guid(41d7f92b7ad5ec140904d3516a7d5988) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_150.asset using Guid(41d7f92b7ad5ec140904d3516a7d5988) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6cd60e84ffb3f33b411396ed101ad6f0') in 0.031080 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_16.asset
+  artifactKey: Guid(ec128afb69b97ef42a0bc5621015cb85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_16.asset using Guid(ec128afb69b97ef42a0bc5621015cb85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '31742396297f6acb4ad4f198200dcdf0') in 0.025742 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_3.asset
+  artifactKey: Guid(f32f5c75be1243d40b0a662165ae5522) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_3.asset using Guid(f32f5c75be1243d40b0a662165ae5522) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4d531ed3f3a93a76b6a2733aab8b82d5') in 0.045725 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_21.asset
+  artifactKey: Guid(5415771446cb0a3498a9c35da4a01975) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_21.asset using Guid(5415771446cb0a3498a9c35da4a01975) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef383037275f31fd043e6532c2c563b8') in 0.013673 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_27.asset
+  artifactKey: Guid(6eb3d9a282bfa4f43b896076b01b3a08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_27.asset using Guid(6eb3d9a282bfa4f43b896076b01b3a08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8d24ffa5bd88e3d14ebf93abb8020d09') in 0.013782 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_9.asset
+  artifactKey: Guid(b2ae96765a063f44ba17fef8a2351802) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_9.asset using Guid(b2ae96765a063f44ba17fef8a2351802) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0a86957a8c8a2727cd9c93fedb16d9ab') in 0.018205 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_11.asset
+  artifactKey: Guid(c9285399d2bf7d3438058cd57a6517d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_11.asset using Guid(c9285399d2bf7d3438058cd57a6517d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a261b5c6a0fda59ceb52f320f0418c60') in 0.010895 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_6.asset
+  artifactKey: Guid(8039a2379901c2c4a943a099bc430f8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_6.asset using Guid(8039a2379901c2c4a943a099bc430f8a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9526bcbf027cca5c455a171cd8331c55') in 0.021793 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_10.asset
+  artifactKey: Guid(8770cee104313154cb1ddb4007c562df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_10.asset using Guid(8770cee104313154cb1ddb4007c562df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fe38a5b1efb47c39794d239934b3220f') in 0.009822 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_43.asset
+  artifactKey: Guid(4863e6f803d0e064eaca98ad6c435c27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_43.asset using Guid(4863e6f803d0e064eaca98ad6c435c27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '52f6d008ecbe67e03eafea924434ccd8') in 0.011561 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_22.asset
+  artifactKey: Guid(257d54d0a9127e340a793f05e854579c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_22.asset using Guid(257d54d0a9127e340a793f05e854579c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '26706672c76e312fbacd6bbc8e6acea7') in 0.010054 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_32.asset
+  artifactKey: Guid(d4cf129ce80fe0240aad983363231b64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_32.asset using Guid(d4cf129ce80fe0240aad983363231b64) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '72134de5778faf63c6213ff9aa3b93f8') in 0.011730 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_15.asset
+  artifactKey: Guid(ea9c0b639ad81664aa0c21e29c1bca37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_15.asset using Guid(ea9c0b639ad81664aa0c21e29c1bca37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a1ba18ff1027754111f425918130f8a7') in 0.009934 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_28.asset
+  artifactKey: Guid(df59cbfcf369bf045aff7fd0808585ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_28.asset using Guid(df59cbfcf369bf045aff7fd0808585ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94f07455a359da9f45532041afbb1e69') in 0.012057 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_14.asset
+  artifactKey: Guid(5f57706f36e83b949a198b8a1190f423) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_14.asset using Guid(5f57706f36e83b949a198b8a1190f423) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2f3881c25c1f5e00f7b9e93c072f30e6') in 0.011732 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_33.asset
+  artifactKey: Guid(db9a374c0354cee4384a4157a10864ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_33.asset using Guid(db9a374c0354cee4384a4157a10864ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '189b40f1773ecfa6f594c09eeeb1bd15') in 0.011460 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_41.asset
+  artifactKey: Guid(6d60640e33cb1a24d81929b1b9baf88f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_41.asset using Guid(6d60640e33cb1a24d81929b1b9baf88f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '82724119375573c6292eb764ef5d6e6a') in 0.011003 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_12.asset
+  artifactKey: Guid(bfa7500776c2b7e458de16cc80c4d913) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_12.asset using Guid(bfa7500776c2b7e458de16cc80c4d913) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'abfface59e37e1289c9cf2d8b528a7a6') in 0.010696 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_30.asset
+  artifactKey: Guid(ec53bae332fb1ee41b5f4b077922433d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_30.asset using Guid(ec53bae332fb1ee41b5f4b077922433d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6d2466d69a011d88ad329cffd82cfd2c') in 0.010848 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

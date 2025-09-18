@@ -1,0 +1,1654 @@
+fileFormatVersion: 2
+guid: 6ed29252799dc01409dc57c3831b824c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_3
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 303
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a81368b52f827a645a4baa04a8aa505d
+      internalID: -1002870629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_5
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 303
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc88f26f7d8c7f74893e3c451fb88c9e
+      internalID: 2118394711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_7
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 303
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c3ddc7e34b97a24381f95b0e8ff4273
+      internalID: 528776753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_9
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 303
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1973d837c9e5e734bb4a6972ba1d6c19
+      internalID: -1573576107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_11
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 303
+        width: 64
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ecdafa91fdb054a83c751fb7a15a9e
+      internalID: 995599900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_13
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 305
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63558a93dc02a5d49bb691acf442d127
+      internalID: 1990737497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6b21785ac4c5a47adff72a035a81cf
+      internalID: 1132270226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_25
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6b97848477e2446ad679891718a207
+      internalID: -682587302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_26
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a0f09b21484e849b83a195a9e2e73c
+      internalID: -845887947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eab93e1c091d204eafe9df22e13ed34
+      internalID: 1923940850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_28
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 368fc9a149367fd47a0b170163b8ce38
+      internalID: -842217818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_29
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f188c612942ea9a479b57e93a7502d13
+      internalID: -1191563077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_30
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccf4df8366e112241a29eacfd46f9906
+      internalID: -847318278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_31
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7ebda86a0782db42a35beb6cc34ebbb
+      internalID: 58133143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_32
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24efd9a8ea1165d4387e15746eef817b
+      internalID: 2072138973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_33
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aace1726f38198d4da58b185b4f3481d
+      internalID: -899937137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_34
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61776644f754f414bb4fb8f0780c8eaf
+      internalID: 23997785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_35
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1af86afab4cf24c83c8d18ea14a2fd
+      internalID: 769987550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_36
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d6529ad854f7f2408c87accfbaa7d32
+      internalID: -345933629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_37
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6044497ebb1df2a4e82f6539f5f3b159
+      internalID: -348554580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_38
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bda0caef44f6ef45b983b2b1fb66b71
+      internalID: -1454999656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_39
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96f16bd01fb3d914d9a8a5fb2065cb16
+      internalID: -955778505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_40
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116f9644b54a6c140b2674bd14d77b3d
+      internalID: 748644775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_41
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83dafa439c70cf142a5f9eaafe4b1052
+      internalID: 558674588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_42
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52bbd7f947c43a04da8366e63307338d
+      internalID: -1892935361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_43
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 263
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ef14484507007a4c874c9757a64992c
+      internalID: 1207921466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_44
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04be4aeb3699fe441b7cd2038e47860c
+      internalID: -873356394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_45
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152d2c258b9084849a87d923fda7506a
+      internalID: -1569768457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_46
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8dcddb9e5ab1b84e8c5ff7f5c22ec58
+      internalID: -334026958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_47
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb07b795643b2b84f86d1cdd869bfc51
+      internalID: 1416637899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_48
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32538fbea392f8d40b0ddefb7055f4d2
+      internalID: -354154286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_49
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 008e1b33e395b414c98f1f123db43a2d
+      internalID: -1925125471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_50
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 373eb1253d322014ebf40b471a771295
+      internalID: 1513970467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_51
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 36cf0a889f3e51149982d0cd23beab03
+      internalID: 640785217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_52
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 229
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a7c79f8919161c4cb07b69cff5145f6
+      internalID: -38881493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_53
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6268e0539b950bf4589874088ae99392
+      internalID: -486616514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_54
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9663742c3a0749843b2ea1cefbbcbf0a
+      internalID: -1693564714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_55
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00c7fac7a67616e48a6341120bb7c200
+      internalID: 306094578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_56
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1e21840fe46b354db2065e652e90c1f
+      internalID: 1841885553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_57
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90d4c3045ab789146b0263016f1b7b65
+      internalID: 1709699992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_58
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c915fa3cc8719a745894511afe0bedb2
+      internalID: 142695502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_59
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52837db79a4122444b89cc63ca65c744
+      internalID: 1954366016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_60
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48ffcf0cae9f94d4baf42fa6d1fcff70
+      internalID: -792529388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_61
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f10c880f0f986f742891e5e12fe47495
+      internalID: -505580365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_62
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc790c6c39f901742a78169589ca9493
+      internalID: -1966616888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_63
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cd5a4f48633d2544a8ab30d881d396d
+      internalID: -1833757152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_64
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 195
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33c757e12dcb34943adbcf841091ed66
+      internalID: -2121824069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_65
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33183afd134ed5a4aa19f34976149dfe
+      internalID: 1933857043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_66
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1a93ab906d9af643bfe74f8ba049a4f
+      internalID: 304782549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_67
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8619fedec13f7774897bd062c26f11ad
+      internalID: 892843776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_68
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31ef0a93993d88848a2c5e31b00e121a
+      internalID: -902861395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_69
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d5d558a717cb124093ee62065dc2513
+      internalID: 1076743203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_70
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f18e810a3eadb4baab8aa321d7f535
+      internalID: 389700190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_71
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2bf146ee2fe55a44ab44a2e69ee755b
+      internalID: -552273638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_72
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9798a6de8333e064983c213a25d1585d
+      internalID: -1272552350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_73
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 161
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b04797c64ac9749bc12a36ee09dcc7
+      internalID: -864837177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_74
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 127
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c98945ab98331ee4e9c902925c72fafb
+      internalID: -249787274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_75
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 127
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33909b7777f038d44b8dd65be2bc3ebc
+      internalID: -1217213846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_76
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 127
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef7c5b919419fa94ca506ad190d5fd13
+      internalID: 1597153034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_77
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 127
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e7b1440504fd014ba51f2f57afd5410
+      internalID: -134202861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_78
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 182697303ac0f8449a128276d2797dfd
+      internalID: 2082630110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_79
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e98557f0e2fc8ff4593801da13452798
+      internalID: -1976211896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_80
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a56161356f974b7428dbc5d836378c32
+      internalID: 31520253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_81
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f00b8afda2e066648b5193bd80d33001
+      internalID: -266240511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_82
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 963026040739ae4498eba5efdbab2fe4
+      internalID: -1689993483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_83
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b4b2aaf29d88594ab186617a39d99bb
+      internalID: -574070775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_84
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd812e3bf8f33f544a239467158c3767
+      internalID: -538839594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pokemon_red_ds_style_sprites_85
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 127
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1873e41fc6a30a648a1d3e5f550a9e81
+      internalID: -759282732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      pokemon_red_ds_style_sprites_0: 185967790
+      pokemon_red_ds_style_sprites_1: 1509278158
+      pokemon_red_ds_style_sprites_10: -1396755923
+      pokemon_red_ds_style_sprites_11: 995599900
+      pokemon_red_ds_style_sprites_12: 2133839901
+      pokemon_red_ds_style_sprites_13: 1990737497
+      pokemon_red_ds_style_sprites_14: 1872613
+      pokemon_red_ds_style_sprites_15: 1486544727
+      pokemon_red_ds_style_sprites_16: -2045403188
+      pokemon_red_ds_style_sprites_17: 896602967
+      pokemon_red_ds_style_sprites_18: 319367708
+      pokemon_red_ds_style_sprites_19: -1239919928
+      pokemon_red_ds_style_sprites_2: 245555365
+      pokemon_red_ds_style_sprites_20: 1447567418
+      pokemon_red_ds_style_sprites_21: -1193103960
+      pokemon_red_ds_style_sprites_22: -846827156
+      pokemon_red_ds_style_sprites_23: 827980143
+      pokemon_red_ds_style_sprites_24: 1132270226
+      pokemon_red_ds_style_sprites_25: -682587302
+      pokemon_red_ds_style_sprites_26: -845887947
+      pokemon_red_ds_style_sprites_27: 1923940850
+      pokemon_red_ds_style_sprites_28: -842217818
+      pokemon_red_ds_style_sprites_29: -1191563077
+      pokemon_red_ds_style_sprites_3: -1002870629
+      pokemon_red_ds_style_sprites_30: -847318278
+      pokemon_red_ds_style_sprites_31: 58133143
+      pokemon_red_ds_style_sprites_32: 2072138973
+      pokemon_red_ds_style_sprites_33: -899937137
+      pokemon_red_ds_style_sprites_34: 23997785
+      pokemon_red_ds_style_sprites_35: 769987550
+      pokemon_red_ds_style_sprites_36: -345933629
+      pokemon_red_ds_style_sprites_37: -348554580
+      pokemon_red_ds_style_sprites_38: -1454999656
+      pokemon_red_ds_style_sprites_39: -955778505
+      pokemon_red_ds_style_sprites_4: 2094524239
+      pokemon_red_ds_style_sprites_40: 748644775
+      pokemon_red_ds_style_sprites_41: 558674588
+      pokemon_red_ds_style_sprites_42: -1892935361
+      pokemon_red_ds_style_sprites_43: 1207921466
+      pokemon_red_ds_style_sprites_44: -873356394
+      pokemon_red_ds_style_sprites_45: -1569768457
+      pokemon_red_ds_style_sprites_46: -334026958
+      pokemon_red_ds_style_sprites_47: 1416637899
+      pokemon_red_ds_style_sprites_48: -354154286
+      pokemon_red_ds_style_sprites_49: -1925125471
+      pokemon_red_ds_style_sprites_5: 2118394711
+      pokemon_red_ds_style_sprites_50: 1513970467
+      pokemon_red_ds_style_sprites_51: 640785217
+      pokemon_red_ds_style_sprites_52: -38881493
+      pokemon_red_ds_style_sprites_53: -486616514
+      pokemon_red_ds_style_sprites_54: -1693564714
+      pokemon_red_ds_style_sprites_55: 306094578
+      pokemon_red_ds_style_sprites_56: 1841885553
+      pokemon_red_ds_style_sprites_57: 1709699992
+      pokemon_red_ds_style_sprites_58: 142695502
+      pokemon_red_ds_style_sprites_59: 1954366016
+      pokemon_red_ds_style_sprites_6: -343602548
+      pokemon_red_ds_style_sprites_60: -792529388
+      pokemon_red_ds_style_sprites_61: -505580365
+      pokemon_red_ds_style_sprites_62: -1966616888
+      pokemon_red_ds_style_sprites_63: -1833757152
+      pokemon_red_ds_style_sprites_64: -2121824069
+      pokemon_red_ds_style_sprites_65: 1933857043
+      pokemon_red_ds_style_sprites_66: 304782549
+      pokemon_red_ds_style_sprites_67: 892843776
+      pokemon_red_ds_style_sprites_68: -902861395
+      pokemon_red_ds_style_sprites_69: 1076743203
+      pokemon_red_ds_style_sprites_7: 528776753
+      pokemon_red_ds_style_sprites_70: 389700190
+      pokemon_red_ds_style_sprites_71: -552273638
+      pokemon_red_ds_style_sprites_72: -1272552350
+      pokemon_red_ds_style_sprites_73: -864837177
+      pokemon_red_ds_style_sprites_74: -249787274
+      pokemon_red_ds_style_sprites_75: -1217213846
+      pokemon_red_ds_style_sprites_76: 1597153034
+      pokemon_red_ds_style_sprites_77: -134202861
+      pokemon_red_ds_style_sprites_78: 2082630110
+      pokemon_red_ds_style_sprites_79: -1976211896
+      pokemon_red_ds_style_sprites_8: -1876902180
+      pokemon_red_ds_style_sprites_80: 31520253
+      pokemon_red_ds_style_sprites_81: -266240511
+      pokemon_red_ds_style_sprites_82: -1689993483
+      pokemon_red_ds_style_sprites_83: -574070775
+      pokemon_red_ds_style_sprites_84: -538839594
+      pokemon_red_ds_style_sprites_85: -759282732
+      pokemon_red_ds_style_sprites_9: -1573576107
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

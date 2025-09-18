@@ -1,0 +1,23 @@
+{
+  "player_build_data": [
+    {
+      "type": "playerBuildTimingData",
+      "msg": {
+        "build_event_id": "c1244f36d8f40f443985581937886a67",
+        "build_player": 31198,
+        "preprocess_player": 196,
+        "produce_player_script_assemblies": 3902,
+        "build_scripts_dlls": 1677,
+        "writing_asset_files": 4967,
+        "postprocess_built_player": 3208,
+        "node_summary_table": [
+          {
+            "name": "Csc",
+            "duration": 1126
+          }
+        ]
+      },
+      "version": 1
+    }
+  ]
+}

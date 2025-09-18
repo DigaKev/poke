@@ -1,0 +1,666 @@
+Using pre-set license
+Built from '2022.3/staging' branch; Version is '2022.3.16f1 (d2c21f0ef2f1) revision 13812255'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Core' Language: 'fr' Physical Memory: 31892 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.16f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker5
+-projectPath
+F:/Unity/Pokemon
+-logFile
+Logs/AssetImportWorker5.log
+-srvPort
+53306
+Successfully changed project path to: F:/Unity/Pokemon
+F:/Unity/Pokemon
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [3904] Host "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2969183763 [EditorId] 2969183763 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRAL4LV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [3904] Host "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 2969183763 [EditorId] 2969183763 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRAL4LV) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+Refreshing native plugins compatible for Editor in 7.03 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.16f1 (d2c21f0ef2f1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path F:/Unity/Pokemon/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3070 Ti (ID=0x2482)
+    Vendor:   NVIDIA
+    VRAM:     8018 MB
+    Driver:   32.0.15.8097
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56396
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.16f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006416 seconds.
+- Loaded All Assemblies, in  0.197 seconds
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 171 ms
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.363 seconds
+Domain Reload Profiling: 559ms
+	BeginReloadAssembly (57ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (0ms)
+	RebuildCommonClasses (18ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (77ms)
+		LoadAssemblies (56ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (76ms)
+			TypeCache.Refresh (75ms)
+				TypeCache.ScanAssembly (67ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (364ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (334ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (243ms)
+			SetLoadedEditorAssemblies (2ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (1ms)
+			ProcessInitializeOnLoadAttributes (63ms)
+			ProcessInitializeOnLoadMethodAttributes (25ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.377 seconds
+Refreshing native plugins compatible for Editor in 1.76 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for Android target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.422 seconds
+Domain Reload Profiling: 798ms
+	BeginReloadAssembly (92ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (6ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (229ms)
+		LoadAssemblies (177ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (103ms)
+			TypeCache.Refresh (87ms)
+				TypeCache.ScanAssembly (78ms)
+			ScanForSourceGeneratedMonoScriptInfo (13ms)
+			ResolveRequiredComponents (2ms)
+	FinalizeReload (422ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (316ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (42ms)
+			ProcessInitializeOnLoadAttributes (224ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 3.01 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 4223 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 68 unused Assets / (217.7 KB). Loaded Objects now: 4708.
+Memory consumption went from 206.4 MB to 206.2 MB.
+Total: 2.677000 ms (FindLiveObjects: 0.262900 ms CreateObjectMapping: 0.093700 ms MarkObjects: 2.141700 ms  DeleteObjects: 0.178200 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 43b350a4d6e6d1791af0b5038c4bea17 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 220726.770624 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_1.asset
+  artifactKey: Guid(bec96a94be9be0242a8c34dc4bcfdff0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_1.asset using Guid(bec96a94be9be0242a8c34dc4bcfdff0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a229f5b229ea400f5768098046d2b585') in 0.050556 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_17.asset
+  artifactKey: Guid(ec0f4f21b0ac0754bad14cb63e24feb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_17.asset using Guid(ec0f4f21b0ac0754bad14cb63e24feb8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bb600dba1bcc9d4068c6679ecca71357') in 0.005976 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_24.asset
+  artifactKey: Guid(08e385c1c4d670a4ebff3cbb52ae4078) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_24.asset using Guid(08e385c1c4d670a4ebff3cbb52ae4078) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '10028c7df8370891811347d9a01aab58') in 0.005124 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_48.asset
+  artifactKey: Guid(bae3171b1774990438b47f159d60a2aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_48.asset using Guid(bae3171b1774990438b47f159d60a2aa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0bec44b3823ae7a1a9e1bd421e6487aa') in 0.005016 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_36.asset
+  artifactKey: Guid(55e23b58699ab234ca86cac77ac07696) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_36.asset using Guid(55e23b58699ab234ca86cac77ac07696) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2ec1d98e2fa89f498add64ca1e006cc8') in 0.005224 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_44.asset
+  artifactKey: Guid(4c8e2507619f76241bc2ace9c20b4a74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_44.asset using Guid(4c8e2507619f76241bc2ace9c20b4a74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab6e2777c003b258e2ab48737c506b85') in 0.005439 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_27.asset
+  artifactKey: Guid(6eb3d9a282bfa4f43b896076b01b3a08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_27.asset using Guid(6eb3d9a282bfa4f43b896076b01b3a08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1736d42fb4c7c8272bbe1cba732a860b') in 0.005672 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_29.asset
+  artifactKey: Guid(00139e34413990e45b6f28873a9a337c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_29.asset using Guid(00139e34413990e45b6f28873a9a337c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e19036799186f62270c7fd2e2d039b20') in 0.005222 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_11.asset
+  artifactKey: Guid(c9285399d2bf7d3438058cd57a6517d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_11.asset using Guid(c9285399d2bf7d3438058cd57a6517d4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9996e7e96a6de5f2e4217c9d644898bc') in 0.005182 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_26.asset
+  artifactKey: Guid(9ab8ef2c34a388b42a655fd478e70e3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_26.asset using Guid(9ab8ef2c34a388b42a655fd478e70e3b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '788ce4d44ccdd7f52b69dcf9957b104d') in 0.004762 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_35.asset
+  artifactKey: Guid(909d6f6b583369c42bc66960ad0c8c9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_35.asset using Guid(909d6f6b583369c42bc66960ad0c8c9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7bed56283af8f4c342dcfac3d284e406') in 0.004653 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_23.asset
+  artifactKey: Guid(b2ba3c52e46d8fa4bad571bb04057a83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_23.asset using Guid(b2ba3c52e46d8fa4bad571bb04057a83) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b097616d5f2bab50e9b7f9d5504cf44f') in 0.004682 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_8.asset
+  artifactKey: Guid(b7802ab26843b6e4f86600390eaeea26) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_8.asset using Guid(b7802ab26843b6e4f86600390eaeea26) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '95e8b17ca2a35952e55c09573ec16646') in 0.004462 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_43.asset
+  artifactKey: Guid(4863e6f803d0e064eaca98ad6c435c27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_43.asset using Guid(4863e6f803d0e064eaca98ad6c435c27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8a736c848846ba8af497d257260f6a4e') in 0.004406 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_37.asset
+  artifactKey: Guid(1d2f67a1e2d722947ac3ac6b280c7c60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_37.asset using Guid(1d2f67a1e2d722947ac3ac6b280c7c60) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1d7fad43f2a8a68752eda50dc2b093fe') in 0.004762 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_15.asset
+  artifactKey: Guid(ea9c0b639ad81664aa0c21e29c1bca37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_15.asset using Guid(ea9c0b639ad81664aa0c21e29c1bca37) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eaa624caa5dbdd61bdb3a4766ffa86bf') in 0.004828 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_18.asset
+  artifactKey: Guid(804a4262f3d45014b8c3fde16ae89c35) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_18.asset using Guid(804a4262f3d45014b8c3fde16ae89c35) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1a292312ab496e1977ae33f0c9fbc619') in 0.004985 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000011 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_7.asset
+  artifactKey: Guid(dffc7090288b3df4e8ed917bfafe4495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_7.asset using Guid(dffc7090288b3df4e8ed917bfafe4495) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3e8df25d3427a16d27e1a8388ca9a48') in 0.004803 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000010 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_47.asset
+  artifactKey: Guid(fe4202cb090f7094eb6447ba86c229d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_47.asset using Guid(fe4202cb090f7094eb6447ba86c229d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b5e47125fdeb383942ad5b1e11beab90') in 0.004557 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_41.asset
+  artifactKey: Guid(6d60640e33cb1a24d81929b1b9baf88f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_41.asset using Guid(6d60640e33cb1a24d81929b1b9baf88f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5914e541ea756205d4cd66eaeddd42d2') in 0.004983 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_12.asset
+  artifactKey: Guid(bfa7500776c2b7e458de16cc80c4d913) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_12.asset using Guid(bfa7500776c2b7e458de16cc80c4d913) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6c42a9e670133f1fe8954563acadffc8') in 0.004763 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Art/pokemon/battle/pokemon1_30.asset
+  artifactKey: Guid(ec53bae332fb1ee41b5f4b077922433d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/battle/pokemon1_30.asset using Guid(ec53bae332fb1ee41b5f4b077922433d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9ca784ffdb6b71a790b520abd0853415') in 0.005045 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 27.454449 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_114.asset
+  artifactKey: Guid(478aae92bde0fff43b01054ec49fc6e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_114.asset using Guid(478aae92bde0fff43b01054ec49fc6e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '006bd2daeda94472ad20b96a8b195adb') in 0.032853 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_138.asset
+  artifactKey: Guid(8855da8c0935d5742b23538155f54a3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_138.asset using Guid(8855da8c0935d5742b23538155f54a3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1af3d2fe66d377ab0e34d1fe553ab984') in 0.029227 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_130.asset
+  artifactKey: Guid(86174cb34ff562b4a9aa4dc7ebf68260) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_130.asset using Guid(86174cb34ff562b4a9aa4dc7ebf68260) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5eeca8078cc6d5ccd6821d1150b48d66') in 0.020312 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_150.asset
+  artifactKey: Guid(42fc52a479bb9bb4ca169301199ed5a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_150.asset using Guid(42fc52a479bb9bb4ca169301199ed5a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a8d1b8837933b8080ebce082c85bb888') in 0.025972 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_124.asset
+  artifactKey: Guid(f711caa57b4b81c48b467782fe9bfcd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_124.asset using Guid(f711caa57b4b81c48b467782fe9bfcd5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b7b4c55a5f47ba4c235f4518651aa19c') in 0.028292 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_147.asset
+  artifactKey: Guid(e0d4a4e720877a64f86b46d52eed17bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_147.asset using Guid(e0d4a4e720877a64f86b46d52eed17bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '19e510c4f7385ecc323089eb10522f7e') in 0.030615 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_145.asset
+  artifactKey: Guid(bb562bde207393840b7d980657a1f357) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_145.asset using Guid(bb562bde207393840b7d980657a1f357) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '54aa0dfb6b32cc54009f446f7a42319f') in 0.025721 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_121.asset
+  artifactKey: Guid(bd925ab0241acfb49947a5c70a84dfbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_121.asset using Guid(bd925ab0241acfb49947a5c70a84dfbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa603e9239538810832a2e79ba6bfaf2') in 0.022616 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_125.asset
+  artifactKey: Guid(2c06f12f307213f498fba7b86a0c5635) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_125.asset using Guid(2c06f12f307213f498fba7b86a0c5635) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1c3c6f702c0b16af66b1cadfc985307e') in 0.079239 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_122.asset
+  artifactKey: Guid(532a765ea29d6bd41af6cc93d00cf872) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_122.asset using Guid(532a765ea29d6bd41af6cc93d00cf872) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1d9fe54eefb3a98702380c3316d3bb62') in 0.012116 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 2.289174 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_106.asset
+  artifactKey: Guid(4c6a383063aed6c4f944501315fc0069) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_106.asset using Guid(4c6a383063aed6c4f944501315fc0069) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a6107b21b0556fcc4951111a80f3737f') in 0.013677 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_111.asset
+  artifactKey: Guid(fb9b161b455dd4a4c97e29191f309f5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_111.asset using Guid(fb9b161b455dd4a4c97e29191f309f5c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ae83a65af3e3a506a3dd96ec4f427fa3') in 0.011776 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.003280 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_98.asset
+  artifactKey: Guid(da9d673b156757245a01c79394371589) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_98.asset using Guid(da9d673b156757245a01c79394371589) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8ee5d0956d8ad9489906c5737f17a72e') in 0.011646 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_101.asset
+  artifactKey: Guid(1fff03ec0c11fb345908d9d0449ccf20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_101.asset using Guid(1fff03ec0c11fb345908d9d0449ccf20) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7329a85147b4124baaf45ae76081fea0') in 0.012304 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.032471 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_90.asset
+  artifactKey: Guid(c1f24851df0c44c479632614c74a4001) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_90.asset using Guid(c1f24851df0c44c479632614c74a4001) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aa919d481742c434184f412c1d40d097') in 0.011272 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_92.asset
+  artifactKey: Guid(e23d209c24654fa40adc98c886cea701) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_92.asset using Guid(e23d209c24654fa40adc98c886cea701) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '21ab34f604de73f129c7bb40b7997bc4') in 0.012205 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.260196 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_82.asset
+  artifactKey: Guid(56d3416afc1b205479b3535a19fd058f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_82.asset using Guid(56d3416afc1b205479b3535a19fd058f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fa10e959d3f5e9af8c567fef670e646b') in 0.011039 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_84.asset
+  artifactKey: Guid(993c303e02d4e5447831f450ad72bb2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_84.asset using Guid(993c303e02d4e5447831f450ad72bb2a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0f755adc5222db213d97231d0697e97b') in 0.011602 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_77.asset
+  artifactKey: Guid(989edafe6928ba248849359745ddbb47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_77.asset using Guid(989edafe6928ba248849359745ddbb47) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9842dc42ae32e185ec28a98d575e99c0') in 0.013278 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_75.asset
+  artifactKey: Guid(b61d3f55c3e039b4dbdf49cea5c050ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_75.asset using Guid(b61d3f55c3e039b4dbdf49cea5c050ae) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd35472e07a2eda70e04688d30c0992c0') in 0.012837 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.009519 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_66.asset
+  artifactKey: Guid(8d5d2182a3c860845b5d730215eb2fb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_66.asset using Guid(8d5d2182a3c860845b5d730215eb2fb3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '6e9887527872780c59e60a9b66ce6717') in 0.011368 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_68.asset
+  artifactKey: Guid(6d79448df2ca0a44395fcc7ddb403b36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_68.asset using Guid(6d79448df2ca0a44395fcc7ddb403b36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da9aa8917482bc0550e90e3e948917b1') in 0.013007 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.713391 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_58.asset
+  artifactKey: Guid(d93f2543c91896b49a6ff035a5131784) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_58.asset using Guid(d93f2543c91896b49a6ff035a5131784) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '51a10b191c7643fe1ebf9a1cbf9285d6') in 0.012642 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_62.asset
+  artifactKey: Guid(467262c807593534a92e2759e2607b71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_62.asset using Guid(467262c807593534a92e2759e2607b71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e2b78c7111502d1b60142fb5fa3211a6') in 0.011299 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.021796 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_50.asset
+  artifactKey: Guid(cba939f9ac0389749b8279f8d9465107) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_50.asset using Guid(cba939f9ac0389749b8279f8d9465107) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1259bd94ef0c593fec7b2516fb7cd79e') in 0.012163 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_53.asset
+  artifactKey: Guid(a69a3e1c6a96aee4aad6cfe320061eac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_53.asset using Guid(a69a3e1c6a96aee4aad6cfe320061eac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fb9c46e73424b8e6cdcf063aa3a8e713') in 0.011935 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 2.735440 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_42.asset
+  artifactKey: Guid(58b7f866fcb70ae46acb8f0e3599701f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_42.asset using Guid(58b7f866fcb70ae46acb8f0e3599701f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd446bdf2dced1bc22c83c99307014735') in 0.011349 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_45.asset
+  artifactKey: Guid(1c17a03c7d4f8dc44833fdcd04424b85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_45.asset using Guid(1c17a03c7d4f8dc44833fdcd04424b85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '16bece97fa8422b4e72abd51847debe6') in 0.011100 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.063736 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_34.asset
+  artifactKey: Guid(683e4ed3d44e25241abf6e76b31b5c27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_34.asset using Guid(683e4ed3d44e25241abf6e76b31b5c27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9a1bcead5fa9d0dbce908248e9c1d1ef') in 0.011436 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_38.asset
+  artifactKey: Guid(69187b8a24029754d91891ec8222f366) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_38.asset using Guid(69187b8a24029754d91891ec8222f366) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bb46db97f9dc9f341edc5d3db7fa1123') in 0.011358 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.012392 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_26.asset
+  artifactKey: Guid(9bb58c03805341c4ca1e993b240ef91b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_26.asset using Guid(9bb58c03805341c4ca1e993b240ef91b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3703999510109e517709a0de003ff62') in 0.011966 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_31.asset
+  artifactKey: Guid(122cedf793484e141af90797cf82ea27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_31.asset using Guid(122cedf793484e141af90797cf82ea27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8809c6ba0431156fce63e098ddf1b4f2') in 0.010793 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.013899 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_18.asset
+  artifactKey: Guid(09ccf69362bac7f44a9f2b5f31fe54e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_18.asset using Guid(09ccf69362bac7f44a9f2b5f31fe54e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '14da2bf96e79457cd77a8d7144b0131e') in 0.010946 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_20.asset
+  artifactKey: Guid(687bd920ddd586f4eb548c4cac5ecf12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_20.asset using Guid(687bd920ddd586f4eb548c4cac5ecf12) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '383777b13fe930ec258653ab55f78724') in 0.011367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.015124 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_10.asset
+  artifactKey: Guid(2ef8bda553d86f34481f39081ce7cef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_10.asset using Guid(2ef8bda553d86f34481f39081ce7cef4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5d0f0b96c4524da9908a7e127b5f86d3') in 0.011284 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_14.asset
+  artifactKey: Guid(8254aef56d00a2c4bb4de384b6532019) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_14.asset using Guid(8254aef56d00a2c4bb4de384b6532019) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b4e2d7e966ea17abaa61a031af4b155d') in 0.011585 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.019369 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_2.asset
+  artifactKey: Guid(76252a4233d303b43907cc5e3b5b71e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_2.asset using Guid(76252a4233d303b43907cc5e3b5b71e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '50270b35f90eebad725a93d4422632bc') in 0.012164 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Art/pokemon/pre-battle/pokemon1m_6.asset
+  artifactKey: Guid(ea3a5e639937be4469b889c5e02f4413) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Art/pokemon/pre-battle/pokemon1m_6.asset using Guid(ea3a5e639937be4469b889c5e02f4413) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ae490fb20f659fd24ed3c2bfe8d44b5') in 0.012492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+TcpMessagingSession - receive error: operation aborted. errorcode: 995, details: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0

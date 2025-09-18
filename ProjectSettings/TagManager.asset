@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - herbes
+  - player
+  - collider
+  - colliderDown
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Buisson
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Forground
+    uniqueID: 2542455515
+    locked: 0
+  - name: player
+    uniqueID: 1685781207
+    locked: 0
+  - name: buisson
+    uniqueID: 2886078849
+    locked: 0
+  - name: ForPlayer
+    uniqueID: 2570721959
+    locked: 0
+  - name: UI
+    uniqueID: 1171894295
+    locked: 0

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: rocher1
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: -1333583664, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: -1171414505, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: -8595426, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: 981822868, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: 1826387119, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: -2112449297, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: 299843197, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  - {fileID: -1035735527, guid: 83b6877d163055c43a7916b2108b8a7e, type: 3}
+  m_MinSpeed: 1
+  m_MaxSpeed: 1
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

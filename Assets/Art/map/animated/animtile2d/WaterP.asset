@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: WaterP
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 21300000, guid: 6c285a7b71a2d8f47bdb6227b779afd8, type: 2}
+  - {fileID: 21300000, guid: ff6e8c136910aef489fe72ab7bf7691c, type: 2}
+  - {fileID: 21300000, guid: aad7b001cfb2b054b87e1f8f83a6e1b7, type: 2}
+  - {fileID: 21300000, guid: f2af1fa84c385644ba628773c9200fea, type: 2}
+  - {fileID: 21300000, guid: 46498c9b2e3fdf34485733715ebc5f7a, type: 2}
+  - {fileID: 21300000, guid: d0b5e5b71d984d844afe44e8959617a0, type: 2}
+  - {fileID: 21300000, guid: bfbc3ae433d08b14993fed2d1f80d79b, type: 2}
+  - {fileID: 21300000, guid: 560fcb1f8752e1a448c783b429e13310, type: 2}
+  m_MinSpeed: 5
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0

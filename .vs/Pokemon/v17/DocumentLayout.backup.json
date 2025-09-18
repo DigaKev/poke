@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Unity\\Pokemon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{443AEE82-87C1-8211-D5BC-E3CA1CC4F237}|Assembly-CSharp.csproj|f:\\unity\\pokemon\\assets\\art\\pokemon\\newbehaviourscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443AEE82-87C1-8211-D5BC-E3CA1CC4F237}|Assembly-CSharp.csproj|solutionrelative:assets\\art\\pokemon\\newbehaviourscript.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443AEE82-87C1-8211-D5BC-E3CA1CC4F237}|Assembly-CSharp.csproj|f:\\unity\\pokemon\\assets\\script\\scenemanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443AEE82-87C1-8211-D5BC-E3CA1CC4F237}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scenemanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Unity\\Pokemon\\Assets\\VideoSon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\VideoSon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{443AEE82-87C1-8211-D5BC-E3CA1CC4F237}|Assembly-CSharp.csproj|F:\\Unity\\Pokemon\\assets\\script\\maleanim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{443AEE82-87C1-8211-D5BC-E3CA1CC4F237}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\maleanim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Unity\\Pokemon\\Assets\\text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\text.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Unity\\Pokemon\\Assets\\StartC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\StartC.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Unity\\Pokemon\\Assets\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Unity\\Pokemon\\Assets\\destroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\destroy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewBehaviourScript.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\Art\\pokemon\\NewBehaviourScript.cs",
+              "RelativeDocumentMoniker": "Assets\\Art\\pokemon\\NewBehaviourScript.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\Art\\pokemon\\NewBehaviourScript.cs",
+              "RelativeToolTip": "Assets\\Art\\pokemon\\NewBehaviourScript.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:23:47.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SceneManage.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\script\\SceneManage.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\SceneManage.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\script\\SceneManage.cs",
+              "RelativeToolTip": "Assets\\script\\SceneManage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T10:33:08.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VideoSon.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\VideoSon.cs",
+              "RelativeDocumentMoniker": "Assets\\VideoSon.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\VideoSon.cs",
+              "RelativeToolTip": "Assets\\VideoSon.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T10:06:19.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "text.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\text.cs",
+              "RelativeDocumentMoniker": "Assets\\text.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\text.cs",
+              "RelativeToolTip": "Assets\\text.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T09:23:17.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StartC.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\StartC.cs",
+              "RelativeDocumentMoniker": "Assets\\StartC.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\StartC.cs",
+              "RelativeToolTip": "Assets\\StartC.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowBIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T19:23:37.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "menu.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\menu.cs",
+              "RelativeDocumentMoniker": "Assets\\menu.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\menu.cs",
+              "RelativeToolTip": "Assets\\menu.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAsAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T20:42:05.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "destroy.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\destroy.cs",
+              "RelativeDocumentMoniker": "Assets\\destroy.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\destroy.cs",
+              "RelativeToolTip": "Assets\\destroy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T21:21:16.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "maleAnim.cs",
+              "DocumentMoniker": "F:\\Unity\\Pokemon\\Assets\\script\\maleAnim.cs",
+              "RelativeDocumentMoniker": "Assets\\script\\maleAnim.cs",
+              "ToolTip": "F:\\Unity\\Pokemon\\Assets\\script\\maleAnim.cs",
+              "RelativeToolTip": "Assets\\script\\maleAnim.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAowG4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T10:18:56.998Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
